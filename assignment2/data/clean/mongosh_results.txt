@@ -1,0 +1,191 @@
+Q00 - Reconcile collection size and show high-demand sample records
+{
+  total_records: 8760,
+  functioning_hours: 8465,
+  non_functioning_hours: 295
+}
+{
+  date: '2018-06-19',
+  weekday: 1,
+  rented_bike_count: 3556,
+  hour: 18,
+  season: 'Summer'
+}
+{
+  date: '2018-06-21',
+  weekday: 3,
+  rented_bike_count: 3418,
+  hour: 18,
+  season: 'Summer'
+}
+{
+  date: '2018-06-12',
+  weekday: 1,
+  rented_bike_count: 3404,
+  hour: 18,
+  season: 'Summer'
+}
+{
+  date: '2018-06-20',
+  weekday: 2,
+  rented_bike_count: 3384,
+  hour: 18,
+  season: 'Summer'
+}
+{
+  date: '2018-06-04',
+  weekday: 0,
+  rented_bike_count: 3380,
+  hour: 18,
+  season: 'Summer'
+}
+Q01 - Business problem 1: rank operating weekday-hour slots for availability planning
+{
+  total_bikes: 93675,
+  eligible_hours: 51,
+  weekday: 'Friday',
+  hour: 18,
+  mean_bikes_per_hour: 1836.8
+}
+{
+  total_bikes: 86741,
+  eligible_hours: 50,
+  weekday: 'Wednesday',
+  hour: 18,
+  mean_bikes_per_hour: 1734.8
+}
+{
+  total_bikes: 88140,
+  eligible_hours: 52,
+  weekday: 'Monday',
+  hour: 18,
+  mean_bikes_per_hour: 1695
+}
+{
+  total_bikes: 80722,
+  eligible_hours: 48,
+  weekday: 'Tuesday',
+  hour: 18,
+  mean_bikes_per_hour: 1681.7
+}
+{
+  total_bikes: 83459,
+  eligible_hours: 50,
+  weekday: 'Thursday',
+  hour: 18,
+  mean_bikes_per_hour: 1669.2
+}
+{
+  total_bikes: 66368,
+  eligible_hours: 48,
+  weekday: 'Tuesday',
+  hour: 8,
+  mean_bikes_per_hour: 1382.7
+}
+{
+  total_bikes: 70302,
+  eligible_hours: 51,
+  weekday: 'Friday',
+  hour: 19,
+  mean_bikes_per_hour: 1378.5
+}
+{
+  total_bikes: 68236,
+  eligible_hours: 51,
+  weekday: 'Friday',
+  hour: 8,
+  mean_bikes_per_hour: 1338
+}
+{
+  total_bikes: 66462,
+  eligible_hours: 50,
+  weekday: 'Wednesday',
+  hour: 19,
+  mean_bikes_per_hour: 1329.2
+}
+{
+  total_bikes: 65003,
+  eligible_hours: 50,
+  weekday: 'Wednesday',
+  hour: 8,
+  mean_bikes_per_hour: 1300.1
+}
+Q02 - Business problem 2: compare precipitation and dry-hour demand by season
+{
+  total_bikes: 1755476,
+  eligible_hours: 1801,
+  season: 'Autumn',
+  weather_exposure: 'dry',
+  mean_bikes_per_hour: 974.7
+}
+{
+  total_bikes: 34526,
+  eligible_hours: 136,
+  season: 'Autumn',
+  weather_exposure: 'precipitation',
+  mean_bikes_per_hour: 253.9
+}
+{
+  total_bikes: 1594373,
+  eligible_hours: 1969,
+  season: 'Spring',
+  weather_exposure: 'dry',
+  mean_bikes_per_hour: 809.7
+}
+{
+  total_bikes: 17536,
+  eligible_hours: 191,
+  season: 'Spring',
+  weather_exposure: 'precipitation',
+  mean_bikes_per_hour: 91.8
+}
+{
+  total_bikes: 2232429,
+  eligible_hours: 2011,
+  season: 'Summer',
+  weather_exposure: 'dry',
+  mean_bikes_per_hour: 1110.1
+}
+{
+  total_bikes: 50805,
+  eligible_hours: 197,
+  season: 'Summer',
+  weather_exposure: 'precipitation',
+  mean_bikes_per_hour: 257.9
+}
+{
+  total_bikes: 424399,
+  eligible_hours: 1753,
+  season: 'Winter',
+  weather_exposure: 'dry',
+  mean_bikes_per_hour: 242.1
+}
+{
+  total_bikes: 62770,
+  eligible_hours: 407,
+  season: 'Winter',
+  weather_exposure: 'precipitation',
+  mean_bikes_per_hour: 154.2
+}
+Q03 - Reconcile total rentals across functioning hours
+{
+  functioning_hours: 8465,
+  total_bikes: 6172314
+}
+Q04 - Validation: unique keys, counts and categories
+{
+  record_count: 8760,
+  distinct_record_ids: 8760,
+  functioning_day_values: [
+    'No',
+    'Yes'
+  ],
+  season_values: [
+    'Autumn',
+    'Spring',
+    'Summer',
+    'Winter'
+  ],
+  missing_record_ids: 0,
+  missing_rental_counts: 0
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "member_id": "M001",
+    "name": "Aarav Mehta",
+    "joined_on": "2024-01-12",
+    "membership_type": "student",
+    "active": true
+  },
+  {
+    "member_id": "M002",
+    "name": "Diya Shah",
+    "joined_on": "2024-02-03",
+    "membership_type": "student",
+    "active": true
+  },
+  {
+    "member_id": "M003",
+    "name": "Kabir Nair",
+    "joined_on": "2024-03-18",
+    "membership_type": "faculty",
+    "active": true
+  },
+  {
+    "member_id": "M004",
+    "name": "Mira Iyer",
+    "joined_on": "2024-04-22",
+    "membership_type": "community",
+    "active": true
+  },
+  {
+    "member_id": "M005",
+    "name": "Arjun Rao",
+    "joined_on": "2024-05-09",
+    "membership_type": "student",
+    "active": true
+  },
+  {
+    "member_id": "M006",
+    "name": "Anaya Das",
+    "joined_on": "2024-06-14",
+    "membership_type": "student",
+    "active": true
+  },
+  {
+    "member_id": "M007",
+    "name": "Ishaan Sen",
+    "joined_on": "2024-07-01",
+    "membership_type": "faculty",
+    "active": true
+  },
+  {
+    "member_id": "M008",
+    "name": "Sara Khan",
+    "joined_on": "2024-08-11",
+    "membership_type": "community",
+    "active": true
+  },
+  {
+    "member_id": "M009",
+    "name": "Vihaan Patel",
+    "joined_on": "2024-09-25",
+    "membership_type": "student",
+    "active": true
+  },
+  {
+    "member_id": "M010",
+    "name": "Tara Bose",
+    "joined_on": "2024-10-05",
+    "membership_type": "student",
+    "active": true
+  },
+  {
+    "member_id": "M011",
+    "name": "Neil Kapoor",
+    "joined_on": "2024-11-17",
+    "membership_type": "faculty",
+    "active": true
+  },
+  {
+    "member_id": "M012",
+    "name": "Riya Menon",
+    "joined_on": "2024-12-02",
+    "membership_type": "community",
+    "active": true
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "source_total_records": 8760,
+  "functioning_hours": 8465,
+  "non_functioning_hours": 295,
+  "q00_high_demand_examples": [
+    {
+      "date": "2018-06-19",
+      "hour": 18,
+      "weekday": 1,
+      "season": "Summer",
+      "rented_bike_count": 3556
+    },
+    {
+      "date": "2018-06-21",
+      "hour": 18,
+      "weekday": 3,
+      "season": "Summer",
+      "rented_bike_count": 3418
+    },
+    {
+      "date": "2018-06-12",
+      "hour": 18,
+      "weekday": 1,
+      "season": "Summer",
+      "rented_bike_count": 3404
+    },
+    {
+      "date": "2018-06-20",
+      "hour": 18,
+      "weekday": 2,
+      "season": "Summer",
+      "rented_bike_count": 3384
+    },
+    {
+      "date": "2018-06-04",
+      "hour": 18,
+      "weekday": 0,
+      "season": "Summer",
+      "rented_bike_count": 3380
+    }
+  ],
+  "q01_top_10_weekday_hour_slots": [
+    {
+      "weekday": "Friday",
+      "hour": 18,
+      "total_bikes": 93675,
+      "eligible_hours": 51,
+      "mean_bikes_per_hour": 1836.8
+    },
+    {
+      "weekday": "Wednesday",
+      "hour": 18,
+      "total_bikes": 86741,
+      "eligible_hours": 50,
+      "mean_bikes_per_hour": 1734.8
+    },
+    {
+      "weekday": "Monday",
+      "hour": 18,
+      "total_bikes": 88140,
+      "eligible_hours": 52,
+      "mean_bikes_per_hour": 1695.0
+    },
+    {
+      "weekday": "Tuesday",
+      "hour": 18,
+      "total_bikes": 80722,
+      "eligible_hours": 48,
+      "mean_bikes_per_hour": 1681.7
+    },
+    {
+      "weekday": "Thursday",
+      "hour": 18,
+      "total_bikes": 83459,
+      "eligible_hours": 50,
+      "mean_bikes_per_hour": 1669.2
+    },
+    {
+      "weekday": "Tuesday",
+      "hour": 8,
+      "total_bikes": 66368,
+      "eligible_hours": 48,
+      "mean_bikes_per_hour": 1382.7
+    },
+    {
+      "weekday": "Friday",
+      "hour": 19,
+      "total_bikes": 70302,
+      "eligible_hours": 51,
+      "mean_bikes_per_hour": 1378.5
+    },
+    {
+      "weekday": "Friday",
+      "hour": 8,
+      "total_bikes": 68236,
+      "eligible_hours": 51,
+      "mean_bikes_per_hour": 1338.0
+    },
+    {
+      "weekday": "Wednesday",
+      "hour": 19,
+      "total_bikes": 66462,
+      "eligible_hours": 50,
+      "mean_bikes_per_hour": 1329.2
+    },
+    {
+      "weekday": "Wednesday",
+      "hour": 8,
+      "total_bikes": 65003,
+      "eligible_hours": 50,
+      "mean_bikes_per_hour": 1300.1
+    }
+  ],
+  "q02_season_by_precipitation": [
+    {
+      "season": "Autumn",
+      "weather_exposure": "dry",
+      "total_bikes": 1755476,
+      "eligible_hours": 1801,
+      "mean_bikes_per_hour": 974.7
+    },
+    {
+      "season": "Autumn",
+      "weather_exposure": "precipitation",
+      "total_bikes": 34526,
+      "eligible_hours": 136,
+      "mean_bikes_per_hour": 253.9
+    },
+    {
+      "season": "Spring",
+      "weather_exposure": "dry",
+      "total_bikes": 1594373,
+      "eligible_hours": 1969,
+      "mean_bikes_per_hour": 809.7
+    },
+    {
+      "season": "Spring",
+      "weather_exposure": "precipitation",
+      "total_bikes": 17536,
+      "eligible_hours": 191,
+      "mean_bikes_per_hour": 91.8
+    },
+    {
+      "season": "Summer",
+      "weather_exposure": "dry",
+      "total_bikes": 2232429,
+      "eligible_hours": 2011,
+      "mean_bikes_per_hour": 1110.1
+    },
+    {
+      "season": "Summer",
+      "weather_exposure": "precipitation",
+      "total_bikes": 50805,
+      "eligible_hours": 197,
+      "mean_bikes_per_hour": 257.9
+    },
+    {
+      "season": "Winter",
+      "weather_exposure": "dry",
+      "total_bikes": 424399,
+      "eligible_hours": 1753,
+      "mean_bikes_per_hour": 242.1
+    },
+    {
+      "season": "Winter",
+      "weather_exposure": "precipitation",
+      "total_bikes": 62770,
+      "eligible_hours": 407,
+      "mean_bikes_per_hour": 154.2
+    }
+  ],
+  "q02_overall_precipitation_comparison": {
+    "dry": {
+      "total_bikes": 6006677,
+      "eligible_hours": 7534,
+      "mean_bikes_per_hour": 797.3
+    },
+    "precipitation": {
+      "total_bikes": 165637,
+      "eligible_hours": 931,
+      "mean_bikes_per_hour": 177.9
+    }
+  }
+}

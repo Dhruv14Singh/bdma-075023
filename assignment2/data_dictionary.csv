@@ -1,0 +1,17 @@
+field,BSON type,source or derivation,meaning,units or allowed values,missing values valid
+record_id,string,derived,date-hour natural key,YYYY-MM-DD_HH; unique,no
+date,string,Date,Calendar date,ISO YYYY-MM-DD,no
+weekday,integer,derived from date,Day of week,Monday=0 through Sunday=6,no
+rented_bike_count,integer,Rented Bike Count,Hourly rental count,Bikes; nonnegative,no
+hour,integer,Hour,Hour of day,0-23,no
+temperature_c,double,Temperature(캜),Air temperature,Celsius,no
+humidity_pct,integer,Humidity(%),Relative humidity,Percent 0-100,no
+wind_speed_m_s,double,Wind speed (m/s),Wind speed,Metres per second; nonnegative,no
+visibility_10m_units,integer,Visibility (10m),Visibility as supplied by source,10 metre units; source max 2000,no
+dew_point_c,double,Dew point temperature(캜),Dew-point temperature,Celsius,no
+solar_radiation_mj_m2,double,Solar Radiation (MJ/m2),Solar radiation,MJ/m²; nonnegative,no
+rainfall_mm,double,Rainfall(mm),Rainfall,Millimetres; nonnegative,no
+snowfall_cm,double,Snowfall (cm),Snowfall,Centimetres; nonnegative,no
+season,string,Seasons,Season,Winter|Spring|Summer|Autumn,no
+holiday,string,Holiday,Holiday status,Holiday|No Holiday,no
+functioning_day,string,Functioning Day,Whether bikes were available for rental that day,Yes|No,no

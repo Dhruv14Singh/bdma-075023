@@ -1,0 +1,530 @@
+[
+  {
+    "loan_id": "L0001",
+    "member_id": "M010",
+    "book_id": "B003",
+    "checkout_date": "2025-09-22",
+    "due_date": "2025-09-29",
+    "return_date": "2025-10-07"
+  },
+  {
+    "loan_id": "L0002",
+    "member_id": "M002",
+    "book_id": "B015",
+    "checkout_date": "2025-09-05",
+    "due_date": "2025-09-12",
+    "return_date": "2025-09-13"
+  },
+  {
+    "loan_id": "L0003",
+    "member_id": "M002",
+    "book_id": "B010",
+    "checkout_date": "2025-10-20",
+    "due_date": "2025-10-27",
+    "return_date": "2025-11-04"
+  },
+  {
+    "loan_id": "L0004",
+    "member_id": "M003",
+    "book_id": "B012",
+    "checkout_date": "2025-01-26",
+    "due_date": "2025-02-09",
+    "return_date": "2025-02-09"
+  },
+  {
+    "loan_id": "L0005",
+    "member_id": "M008",
+    "book_id": "B004",
+    "checkout_date": "2025-02-19",
+    "due_date": "2025-03-12",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0006",
+    "member_id": "M007",
+    "book_id": "B008",
+    "checkout_date": "2025-01-30",
+    "due_date": "2025-02-13",
+    "return_date": "2025-02-21"
+  },
+  {
+    "loan_id": "L0007",
+    "member_id": "M008",
+    "book_id": "B015",
+    "checkout_date": "2025-02-14",
+    "due_date": "2025-02-24",
+    "return_date": "2025-02-27"
+  },
+  {
+    "loan_id": "L0008",
+    "member_id": "M005",
+    "book_id": "B011",
+    "checkout_date": "2025-02-08",
+    "due_date": "2025-02-15",
+    "return_date": "2025-02-15"
+  },
+  {
+    "loan_id": "L0009",
+    "member_id": "M009",
+    "book_id": "B013",
+    "checkout_date": "2025-11-15",
+    "due_date": "2025-11-25",
+    "return_date": "2025-11-25"
+  },
+  {
+    "loan_id": "L0010",
+    "member_id": "M008",
+    "book_id": "B001",
+    "checkout_date": "2025-08-19",
+    "due_date": "2025-08-29",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0011",
+    "member_id": "M010",
+    "book_id": "B015",
+    "checkout_date": "2025-08-11",
+    "due_date": "2025-08-21",
+    "return_date": "2025-08-21"
+  },
+  {
+    "loan_id": "L0012",
+    "member_id": "M012",
+    "book_id": "B009",
+    "checkout_date": "2025-01-13",
+    "due_date": "2025-02-03",
+    "return_date": "2025-02-11"
+  },
+  {
+    "loan_id": "L0013",
+    "member_id": "M012",
+    "book_id": "B011",
+    "checkout_date": "2025-09-16",
+    "due_date": "2025-09-26",
+    "return_date": "2025-09-26"
+  },
+  {
+    "loan_id": "L0014",
+    "member_id": "M006",
+    "book_id": "B002",
+    "checkout_date": "2025-10-17",
+    "due_date": "2025-11-14",
+    "return_date": "2025-11-22"
+  },
+  {
+    "loan_id": "L0015",
+    "member_id": "M006",
+    "book_id": "B015",
+    "checkout_date": "2025-08-01",
+    "due_date": "2025-08-15",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0016",
+    "member_id": "M003",
+    "book_id": "B001",
+    "checkout_date": "2025-11-14",
+    "due_date": "2025-11-24",
+    "return_date": "2025-11-25"
+  },
+  {
+    "loan_id": "L0017",
+    "member_id": "M006",
+    "book_id": "B013",
+    "checkout_date": "2025-02-04",
+    "due_date": "2025-03-04",
+    "return_date": "2025-03-04"
+  },
+  {
+    "loan_id": "L0018",
+    "member_id": "M009",
+    "book_id": "B003",
+    "checkout_date": "2025-08-29",
+    "due_date": "2025-09-19",
+    "return_date": "2025-09-22"
+  },
+  {
+    "loan_id": "L0019",
+    "member_id": "M007",
+    "book_id": "B008",
+    "checkout_date": "2025-07-01",
+    "due_date": "2025-07-11",
+    "return_date": "2025-07-19"
+  },
+  {
+    "loan_id": "L0020",
+    "member_id": "M006",
+    "book_id": "B004",
+    "checkout_date": "2025-01-24",
+    "due_date": "2025-02-14",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0021",
+    "member_id": "M007",
+    "book_id": "B010",
+    "checkout_date": "2025-12-09",
+    "due_date": "2025-12-19",
+    "return_date": "2025-12-27"
+  },
+  {
+    "loan_id": "L0022",
+    "member_id": "M009",
+    "book_id": "B005",
+    "checkout_date": "2025-06-23",
+    "due_date": "2025-07-14",
+    "return_date": "2025-07-14"
+  },
+  {
+    "loan_id": "L0023",
+    "member_id": "M009",
+    "book_id": "B007",
+    "checkout_date": "2025-02-26",
+    "due_date": "2025-03-12",
+    "return_date": "2025-03-12"
+  },
+  {
+    "loan_id": "L0024",
+    "member_id": "M008",
+    "book_id": "B001",
+    "checkout_date": "2025-01-09",
+    "due_date": "2025-02-06",
+    "return_date": "2025-02-06"
+  },
+  {
+    "loan_id": "L0025",
+    "member_id": "M006",
+    "book_id": "B009",
+    "checkout_date": "2025-06-19",
+    "due_date": "2025-07-03",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0026",
+    "member_id": "M008",
+    "book_id": "B002",
+    "checkout_date": "2025-04-16",
+    "due_date": "2025-05-07",
+    "return_date": "2025-05-07"
+  },
+  {
+    "loan_id": "L0027",
+    "member_id": "M002",
+    "book_id": "B004",
+    "checkout_date": "2025-11-09",
+    "due_date": "2025-11-23",
+    "return_date": "2025-11-24"
+  },
+  {
+    "loan_id": "L0028",
+    "member_id": "M005",
+    "book_id": "B013",
+    "checkout_date": "2025-03-10",
+    "due_date": "2025-03-17",
+    "return_date": "2025-03-17"
+  },
+  {
+    "loan_id": "L0029",
+    "member_id": "M012",
+    "book_id": "B002",
+    "checkout_date": "2025-04-05",
+    "due_date": "2025-04-19",
+    "return_date": "2025-04-19"
+  },
+  {
+    "loan_id": "L0030",
+    "member_id": "M011",
+    "book_id": "B007",
+    "checkout_date": "2025-10-17",
+    "due_date": "2025-10-24",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0031",
+    "member_id": "M010",
+    "book_id": "B012",
+    "checkout_date": "2025-02-05",
+    "due_date": "2025-03-05",
+    "return_date": "2025-03-06"
+  },
+  {
+    "loan_id": "L0032",
+    "member_id": "M010",
+    "book_id": "B004",
+    "checkout_date": "2025-03-30",
+    "due_date": "2025-04-13",
+    "return_date": "2025-04-13"
+  },
+  {
+    "loan_id": "L0033",
+    "member_id": "M009",
+    "book_id": "B007",
+    "checkout_date": "2025-10-13",
+    "due_date": "2025-10-23",
+    "return_date": "2025-10-23"
+  },
+  {
+    "loan_id": "L0034",
+    "member_id": "M012",
+    "book_id": "B012",
+    "checkout_date": "2025-02-12",
+    "due_date": "2025-02-22",
+    "return_date": "2025-02-22"
+  },
+  {
+    "loan_id": "L0035",
+    "member_id": "M005",
+    "book_id": "B001",
+    "checkout_date": "2025-12-09",
+    "due_date": "2026-01-06",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0036",
+    "member_id": "M012",
+    "book_id": "B003",
+    "checkout_date": "2025-10-30",
+    "due_date": "2025-11-20",
+    "return_date": "2025-11-20"
+  },
+  {
+    "loan_id": "L0037",
+    "member_id": "M002",
+    "book_id": "B001",
+    "checkout_date": "2025-10-16",
+    "due_date": "2025-10-23",
+    "return_date": "2025-10-24"
+  },
+  {
+    "loan_id": "L0038",
+    "member_id": "M006",
+    "book_id": "B008",
+    "checkout_date": "2025-05-25",
+    "due_date": "2025-06-15",
+    "return_date": "2025-06-16"
+  },
+  {
+    "loan_id": "L0039",
+    "member_id": "M003",
+    "book_id": "B014",
+    "checkout_date": "2025-04-13",
+    "due_date": "2025-05-11",
+    "return_date": "2025-05-14"
+  },
+  {
+    "loan_id": "L0040",
+    "member_id": "M006",
+    "book_id": "B001",
+    "checkout_date": "2025-11-13",
+    "due_date": "2025-12-04",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0041",
+    "member_id": "M004",
+    "book_id": "B015",
+    "checkout_date": "2025-10-15",
+    "due_date": "2025-10-22",
+    "return_date": "2025-10-22"
+  },
+  {
+    "loan_id": "L0042",
+    "member_id": "M006",
+    "book_id": "B005",
+    "checkout_date": "2025-10-17",
+    "due_date": "2025-11-07",
+    "return_date": "2025-11-15"
+  },
+  {
+    "loan_id": "L0043",
+    "member_id": "M011",
+    "book_id": "B014",
+    "checkout_date": "2025-05-29",
+    "due_date": "2025-06-19",
+    "return_date": "2025-06-19"
+  },
+  {
+    "loan_id": "L0044",
+    "member_id": "M001",
+    "book_id": "B007",
+    "checkout_date": "2025-10-07",
+    "due_date": "2025-10-28",
+    "return_date": "2025-10-29"
+  },
+  {
+    "loan_id": "L0045",
+    "member_id": "M008",
+    "book_id": "B015",
+    "checkout_date": "2025-04-18",
+    "due_date": "2025-05-09",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0046",
+    "member_id": "M001",
+    "book_id": "B010",
+    "checkout_date": "2025-07-26",
+    "due_date": "2025-08-02",
+    "return_date": "2025-08-10"
+  },
+  {
+    "loan_id": "L0047",
+    "member_id": "M001",
+    "book_id": "B009",
+    "checkout_date": "2025-09-17",
+    "due_date": "2025-09-27",
+    "return_date": "2025-10-05"
+  },
+  {
+    "loan_id": "L0048",
+    "member_id": "M008",
+    "book_id": "B007",
+    "checkout_date": "2025-06-14",
+    "due_date": "2025-07-05",
+    "return_date": "2025-07-05"
+  },
+  {
+    "loan_id": "L0049",
+    "member_id": "M012",
+    "book_id": "B015",
+    "checkout_date": "2025-08-04",
+    "due_date": "2025-08-25",
+    "return_date": "2025-08-28"
+  },
+  {
+    "loan_id": "L0050",
+    "member_id": "M003",
+    "book_id": "B012",
+    "checkout_date": "2025-01-12",
+    "due_date": "2025-02-09",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0051",
+    "member_id": "M004",
+    "book_id": "B005",
+    "checkout_date": "2025-02-12",
+    "due_date": "2025-02-19",
+    "return_date": "2025-02-20"
+  },
+  {
+    "loan_id": "L0052",
+    "member_id": "M008",
+    "book_id": "B002",
+    "checkout_date": "2025-09-18",
+    "due_date": "2025-10-02",
+    "return_date": "2025-10-02"
+  },
+  {
+    "loan_id": "L0053",
+    "member_id": "M008",
+    "book_id": "B006",
+    "checkout_date": "2025-08-29",
+    "due_date": "2025-09-26",
+    "return_date": "2025-09-27"
+  },
+  {
+    "loan_id": "L0054",
+    "member_id": "M012",
+    "book_id": "B003",
+    "checkout_date": "2025-11-07",
+    "due_date": "2025-11-28",
+    "return_date": "2025-11-29"
+  },
+  {
+    "loan_id": "L0055",
+    "member_id": "M012",
+    "book_id": "B007",
+    "checkout_date": "2025-01-22",
+    "due_date": "2025-01-29",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0056",
+    "member_id": "M011",
+    "book_id": "B002",
+    "checkout_date": "2025-04-18",
+    "due_date": "2025-04-25",
+    "return_date": "2025-05-03"
+  },
+  {
+    "loan_id": "L0057",
+    "member_id": "M007",
+    "book_id": "B010",
+    "checkout_date": "2025-04-08",
+    "due_date": "2025-04-15",
+    "return_date": "2025-04-18"
+  },
+  {
+    "loan_id": "L0058",
+    "member_id": "M010",
+    "book_id": "B015",
+    "checkout_date": "2025-10-20",
+    "due_date": "2025-11-17",
+    "return_date": "2025-11-17"
+  },
+  {
+    "loan_id": "L0059",
+    "member_id": "M005",
+    "book_id": "B012",
+    "checkout_date": "2025-09-30",
+    "due_date": "2025-10-21",
+    "return_date": "2025-10-21"
+  },
+  {
+    "loan_id": "L0060",
+    "member_id": "M003",
+    "book_id": "B010",
+    "checkout_date": "2025-07-14",
+    "due_date": "2025-08-11",
+    "return_date": null
+  },
+  {
+    "loan_id": "L0001",
+    "member_id": "M010",
+    "book_id": "B003",
+    "checkout_date": "2025-09-22",
+    "due_date": "2025-09-29",
+    "return_date": "2025-10-07"
+  },
+  {
+    "loan_id": "L9001",
+    "member_id": "M999",
+    "book_id": "B001",
+    "checkout_date": "2025-10-01",
+    "due_date": "2025-10-15",
+    "return_date": "2025-10-12"
+  },
+  {
+    "loan_id": "L9002",
+    "member_id": "M001",
+    "book_id": "B001",
+    "checkout_date": "not-a-date",
+    "due_date": "2025-10-15",
+    "return_date": null
+  },
+  {
+    "loan_id": "L9003",
+    "member_id": "M001",
+    "book_id": "B999",
+    "checkout_date": "2025-10-01",
+    "due_date": "2025-10-15",
+    "return_date": "2025-10-12"
+  },
+  {
+    "loan_id": "L9004",
+    "member_id": "M001",
+    "book_id": "B001",
+    "checkout_date": 20251001,
+    "due_date": "2025-10-15",
+    "return_date": null
+  },
+  {
+    "loan_id": "L9005",
+    "member_id": "M001",
+    "book_id": "B001",
+    "checkout_date": "2025-10-20",
+    "due_date": "2025-10-10",
+    "return_date": null
+  }
+]

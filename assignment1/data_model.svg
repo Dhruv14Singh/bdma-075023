@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="690" viewBox="0 0 1280 690" role="img" aria-labelledby="title desc">
+<title id="title">Library loans MongoDB collection model</title>
+<desc id="desc">Members and Books each have a one-to-many relationship with Loans. A loan document references one member and one book.</desc>
+<defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172033; }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; }
+    .head { fill: #183b56; }
+    .head2 { fill: #25617b; }
+    .title { fill: #ffffff; font-size: 23px; font-weight: 700; }
+    .field { font-size: 18px; }
+    .key { font-weight: 700; fill: #0c5975; }
+    .meta { font-size: 16px; fill: #526175; }
+    .relation { stroke: #50728a; stroke-width: 3; fill: none; }
+    .tag { fill: #e8f1f6; stroke: #c6dce7; }
+  </style>
+</defs>
+<rect width="1280" height="690" fill="#f7f9fc"/>
+<text x="640" y="58" text-anchor="middle" font-size="30" font-weight="700">Library Loans: Collection Relationships</text>
+<text x="640" y="88" text-anchor="middle" class="meta">One loan document records one checkout and references one member and one book.</text>
+
+<!-- Relationship connectors behind the collections -->
+<path class="relation" d="M390 354 C420 354 430 354 460 354"/>
+<path class="relation" d="M820 354 C850 354 860 354 890 354"/>
+<circle cx="390" cy="354" r="6" fill="#50728a"/><circle cx="460" cy="354" r="6" fill="#50728a"/>
+<circle cx="820" cy="354" r="6" fill="#50728a"/><circle cx="890" cy="354" r="6" fill="#50728a"/>
+<rect class="tag" x="365" y="274" width="122" height="44" rx="11"/>
+<text x="426" y="292" text-anchor="middle" class="meta">1 member</text><text x="426" y="310" text-anchor="middle" class="meta">many loans</text>
+<rect class="tag" x="795" y="274" width="122" height="44" rx="11"/>
+<text x="856" y="292" text-anchor="middle" class="meta">1 book</text><text x="856" y="310" text-anchor="middle" class="meta">many loans</text>
+
+<!-- Members -->
+<rect class="card" x="60" y="190" width="330" height="330" rx="16"/>
+<path class="head" d="M76 190h298a16 16 0 0 1 16 16v48H60v-48a16 16 0 0 1 16-16z"/>
+<text class="title" x="225" y="226" text-anchor="middle">members</text>
+<text class="field key" x="88" y="288">member_id</text><text class="meta" x="220" y="288">primary key</text>
+<text class="field" x="88" y="326">name</text>
+<text class="field" x="88" y="364">joined_on</text>
+<text class="field" x="88" y="402">membership_type</text>
+<text class="field" x="88" y="440">active</text>
+<text class="meta" x="88" y="489">One member can borrow many times.</text>
+
+<!-- Loans -->
+<rect class="card" x="460" y="150" width="360" height="410" rx="16"/>
+<path class="head2" d="M476 150h328a16 16 0 0 1 16 16v48H460v-48a16 16 0 0 1 16-16z"/>
+<text class="title" x="640" y="186" text-anchor="middle">loans</text>
+<text class="field key" x="490" y="248">loan_id</text><text class="meta" x="620" y="248">primary key</text>
+<text class="field key" x="490" y="286">member_id</text><text class="meta" x="620" y="286">reference to members</text>
+<text class="field key" x="490" y="324">book_id</text><text class="meta" x="620" y="324">reference to books</text>
+<text class="field" x="490" y="362">checkout_date</text>
+<text class="field" x="490" y="400">due_date</text>
+<text class="field" x="490" y="438">return_date</text>
+<text class="meta" x="490" y="496">Null return_date means an open loan.</text>
+<text class="meta" x="490" y="522">No member or book details are duplicated.</text>
+
+<!-- Books -->
+<rect class="card" x="890" y="190" width="330" height="330" rx="16"/>
+<path class="head" d="M906 190h298a16 16 0 0 1 16 16v48H890v-48a16 16 0 0 1 16-16z"/>
+<text class="title" x="1055" y="226" text-anchor="middle">books</text>
+<text class="field key" x="918" y="288">book_id</text><text class="meta" x="1037" y="288">primary key</text>
+<text class="field" x="918" y="326">title</text>
+<text class="field" x="918" y="364">author</text>
+<text class="field" x="918" y="402">genre</text>
+<text class="field" x="918" y="440">publication_year</text>
+<text class="field" x="918" y="478">replacement_cost_inr</text>
+
+<text x="640" y="625" text-anchor="middle" class="meta">The model uses references for reusable member and catalogue records; loan-specific dates stay with the transaction.</text>
+</svg>

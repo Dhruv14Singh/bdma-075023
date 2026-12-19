@@ -1,0 +1,55 @@
+{
+  "dataset": "Synthetic library circulation records",
+  "synthetic": true,
+  "seed": 75023,
+  "as_of_date": "2025-12-31",
+  "counts": {
+    "members": {
+      "raw": 12,
+      "clean": 12
+    },
+    "books": {
+      "raw": 15,
+      "clean": 15
+    },
+    "loans": {
+      "raw": 66,
+      "clean": 60
+    }
+  },
+  "loan_removals": {
+    "duplicate_loan_id": 1,
+    "inconsistent_date_type": 1,
+    "invalid_date_format": 1,
+    "invalid_date_order": 1,
+    "unmatched_book_reference": 1,
+    "unmatched_member_reference": 1
+  },
+  "validation_checks": {
+    "raw": {
+      "missing_required_values": 0,
+      "member_type_violations": 0,
+      "book_type_violations": 0,
+      "loan_type_violations": 1,
+      "date_format_violations": 1,
+      "invalid_book_numeric_ranges": 0,
+      "date_order_violations_among_parseable_rows": 1
+    },
+    "clean": {
+      "missing_required_values": 0,
+      "member_type_violations": 0,
+      "book_type_violations": 0,
+      "loan_type_violations": 0,
+      "date_format_violations": 0,
+      "invalid_book_numeric_ranges": 0,
+      "date_order_violations": 0
+    }
+  },
+  "normalized_book_genres": 2,
+  "missing_return_dates_retained": 12,
+  "clean_relationship_checks": {
+    "loans_with_missing_member": 0,
+    "loans_with_missing_book": 0,
+    "duplicate_loan_ids": 0
+  }
+}

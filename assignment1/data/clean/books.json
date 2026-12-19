@@ -1,0 +1,122 @@
+[
+  {
+    "book_id": "B001",
+    "title": "The Blue Umbrella",
+    "author": "Ruskin Bond",
+    "genre": "Fiction",
+    "publication_year": 1980,
+    "replacement_cost_inr": 299
+  },
+  {
+    "book_id": "B002",
+    "title": "The Guide",
+    "author": "R. K. Narayan",
+    "genre": "Fiction",
+    "publication_year": 1958,
+    "replacement_cost_inr": 399
+  },
+  {
+    "book_id": "B003",
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "genre": "Biography",
+    "publication_year": 1999,
+    "replacement_cost_inr": 450
+  },
+  {
+    "book_id": "B004",
+    "title": "The Discovery of India",
+    "author": "Jawaharlal Nehru",
+    "genre": "History",
+    "publication_year": 1946,
+    "replacement_cost_inr": 599
+  },
+  {
+    "book_id": "B005",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "genre": "Science",
+    "publication_year": 1988,
+    "replacement_cost_inr": 699
+  },
+  {
+    "book_id": "B006",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "publication_year": 1937,
+    "replacement_cost_inr": 499
+  },
+  {
+    "book_id": "B007",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "publication_year": 1813,
+    "replacement_cost_inr": 349
+  },
+  {
+    "book_id": "B008",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "Fiction",
+    "publication_year": 1988,
+    "replacement_cost_inr": 399
+  },
+  {
+    "book_id": "B009",
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "genre": "Science",
+    "publication_year": 1980,
+    "replacement_cost_inr": 549
+  },
+  {
+    "book_id": "B010",
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "genre": "Science Fiction",
+    "publication_year": 2011,
+    "replacement_cost_inr": 499
+  },
+  {
+    "book_id": "B011",
+    "title": "Train to Pakistan",
+    "author": "Khushwant Singh",
+    "genre": "History",
+    "publication_year": 1956,
+    "replacement_cost_inr": 399
+  },
+  {
+    "book_id": "B012",
+    "title": "Ikigai",
+    "author": "Héctor García",
+    "genre": "Self-Help",
+    "publication_year": 2016,
+    "replacement_cost_inr": 450
+  },
+  {
+    "book_id": "B013",
+    "title": "The White Tiger",
+    "author": "Aravind Adiga",
+    "genre": "Fiction",
+    "publication_year": 2008,
+    "replacement_cost_inr": 399
+  },
+  {
+    "book_id": "B014",
+    "title": "A Suitable Boy",
+    "author": "Vikram Seth",
+    "genre": "Fiction",
+    "publication_year": 1993,
+    "replacement_cost_inr": 799
+  },
+  {
+    "book_id": "B015",
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "genre": "Science",
+    "publication_year": 2016,
+    "replacement_cost_inr": 699
+  }
+]

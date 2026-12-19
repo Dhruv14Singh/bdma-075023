@@ -1,0 +1,198 @@
+Q01 - Basic filter, projection, sort: open loans due before the reporting date
+{
+  loan_id: 'L0055',
+  member_id: 'M012',
+  book_id: 'B007',
+  due_date: '2025-01-29'
+}
+{
+  loan_id: 'L0050',
+  member_id: 'M003',
+  book_id: 'B012',
+  due_date: '2025-02-09'
+}
+{
+  loan_id: 'L0020',
+  member_id: 'M006',
+  book_id: 'B004',
+  due_date: '2025-02-14'
+}
+{
+  loan_id: 'L0005',
+  member_id: 'M008',
+  book_id: 'B004',
+  due_date: '2025-03-12'
+}
+{
+  loan_id: 'L0045',
+  member_id: 'M008',
+  book_id: 'B015',
+  due_date: '2025-05-09'
+}
+{
+  loan_id: 'L0025',
+  member_id: 'M006',
+  book_id: 'B009',
+  due_date: '2025-07-03'
+}
+{
+  loan_id: 'L0060',
+  member_id: 'M003',
+  book_id: 'B010',
+  due_date: '2025-08-11'
+}
+{
+  loan_id: 'L0015',
+  member_id: 'M006',
+  book_id: 'B015',
+  due_date: '2025-08-15'
+}
+{
+  loan_id: 'L0010',
+  member_id: 'M008',
+  book_id: 'B001',
+  due_date: '2025-08-29'
+}
+{
+  loan_id: 'L0030',
+  member_id: 'M011',
+  book_id: 'B007',
+  due_date: '2025-10-24'
+}
+{
+  loan_id: 'L0040',
+  member_id: 'M006',
+  book_id: 'B001',
+  due_date: '2025-12-04'
+}
+Q02 - Count loans by membership type (relationship-aware $lookup)
+{
+  _id: 'student',
+  loan_count: 29
+}
+{
+  _id: 'community',
+  loan_count: 19
+}
+{
+  _id: 'faculty',
+  loan_count: 12
+}
+Q03 - Loan status counts as of 2025-12-31
+{
+  _id: 'open_not_yet_due',
+  loan_count: 1
+}
+{
+  _id: 'open_overdue',
+  loan_count: 11
+}
+{
+  _id: 'returned_late',
+  loan_count: 26
+}
+{
+  _id: 'returned_on_time',
+  loan_count: 22
+}
+Q04 - Most borrowed books by genre, using multi-stage aggregation
+{
+  loan_count: 8,
+  genre: 'Science',
+  book_id: 'B015',
+  title: 'The Gene'
+}
+{
+  loan_count: 6,
+  genre: 'Fiction',
+  book_id: 'B007',
+  title: 'Pride and Prejudice'
+}
+{
+  loan_count: 6,
+  genre: 'Fiction',
+  book_id: 'B001',
+  title: 'The Blue Umbrella'
+}
+{
+  loan_count: 5,
+  genre: 'Self-Help',
+  book_id: 'B012',
+  title: 'Ikigai'
+}
+{
+  loan_count: 5,
+  genre: 'Fiction',
+  book_id: 'B002',
+  title: 'The Guide'
+}
+{
+  loan_count: 5,
+  genre: 'Science Fiction',
+  book_id: 'B010',
+  title: 'The Martian'
+}
+{
+  loan_count: 4,
+  genre: 'History',
+  book_id: 'B004',
+  title: 'The Discovery of India'
+}
+{
+  loan_count: 4,
+  genre: 'Biography',
+  book_id: 'B003',
+  title: 'Wings of Fire'
+}
+{
+  loan_count: 3,
+  genre: 'Science',
+  book_id: 'B005',
+  title: 'A Brief History of Time'
+}
+{
+  loan_count: 3,
+  genre: 'Science',
+  book_id: 'B009',
+  title: 'Cosmos'
+}
+Q05 - Example loan documents with member and book details
+{
+  loan_id: 'L0001',
+  checkout_date: '2025-09-22',
+  due_date: '2025-09-29',
+  return_date: '2025-10-07',
+  member_name: 'Tara Bose',
+  membership_type: 'student',
+  book_title: 'Wings of Fire',
+  genre: 'Biography'
+}
+{
+  loan_id: 'L0002',
+  checkout_date: '2025-09-05',
+  due_date: '2025-09-12',
+  return_date: '2025-09-13',
+  member_name: 'Diya Shah',
+  membership_type: 'student',
+  book_title: 'The Gene',
+  genre: 'Science'
+}
+{
+  loan_id: 'L0003',
+  checkout_date: '2025-10-20',
+  due_date: '2025-10-27',
+  return_date: '2025-11-04',
+  member_name: 'Diya Shah',
+  membership_type: 'student',
+  book_title: 'The Martian',
+  genre: 'Science Fiction'
+}
+Q06 - Reconciliation counts and referential-integrity checks
+{
+  members: 12,
+  books: 15,
+  loans: 60,
+  duplicate_loan_id_groups: [],
+  orphan_member_references: [],
+  orphan_book_references: []
+}

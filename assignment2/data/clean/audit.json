@@ -1,0 +1,69 @@
+{
+  "source_record_count": 8760,
+  "clean_record_count": 8760,
+  "date_min": "2017-12-01",
+  "date_max": "2018-11-30",
+  "raw_validation_findings": {},
+  "raw_missing_required_cells": 0,
+  "raw_duplicate_date_hour_keys": 0,
+  "raw_functioning_day_counts": {
+    "Yes": 8465,
+    "No": 295
+  },
+  "observed_numeric_extrema": {
+    "rented_bike_count": [
+      0,
+      3556
+    ],
+    "temperature_c": [
+      -17.8,
+      39.4
+    ],
+    "dew_point_c": [
+      -30.6,
+      27.2
+    ],
+    "humidity_pct": [
+      0,
+      98
+    ],
+    "wind_speed_m_s": [
+      0.0,
+      7.4
+    ],
+    "visibility_10m_units": [
+      27,
+      2000
+    ],
+    "solar_radiation_mj_m2": [
+      0.0,
+      3.52
+    ],
+    "rainfall_mm": [
+      0.0,
+      35.0
+    ],
+    "snowfall_cm": [
+      0.0,
+      8.8
+    ]
+  },
+  "clean_validation": {
+    "missing_fields": 0,
+    "duplicate_record_ids": 0,
+    "records_with_invalid_hour": 0,
+    "records_with_invalid_weekday": 0,
+    "records_with_negative_rentals": 0,
+    "records_with_invalid_humidity": 0,
+    "records_with_negative_weather_measure": 0,
+    "records_outside_plausible_weather_ranges": 0,
+    "invalid_categories": 0
+  },
+  "transformations": [
+    "Renamed source headers to snake_case field names.",
+    "Parsed Date from DD/MM/YYYY and stored ISO YYYY-MM-DD string.",
+    "Converted numeric columns to integer or float types as listed in data_dictionary.csv.",
+    "Derived weekday from the parsed date using Monday=0 through Sunday=6.",
+    "Created record_id from date and hour to enforce the natural composite key."
+  ]
+}

@@ -1,0 +1,18 @@
+collection,field,BSON type,meaning,units or allowed values,missing values valid
+members,member_id,string,Stable member identifier,Unique M001-style key,no
+members,name,string,Member display name,Non-empty synthetic name,no
+members,joined_on,string,Membership start date,YYYY-MM-DD,no
+members,membership_type,string,Membership category,student|faculty|community,no
+members,active,boolean,Whether membership is active,true|false,no
+books,book_id,string,Stable catalogue identifier,Unique B001-style key,no
+books,title,string,Book title,Non-empty,no
+books,author,string,Author name,Non-empty,no
+books,genre,string,Normalized genre label,Free text after trimming and title-case normalization,no
+books,publication_year,integer,Publication year,1400-2025 in this sample,no
+books,replacement_cost_inr,integer,Illustrative replacement cost,Indian rupees (INR); positive,no
+loans,loan_id,string,Stable circulation transaction identifier,Unique L0001-style key,no
+loans,member_id,string,Member reference,Must match members.member_id,no
+loans,book_id,string,Book reference,Must match books.book_id,no
+loans,checkout_date,string,Date the loan began,YYYY-MM-DD,no
+loans,due_date,string,Expected return date,YYYY-MM-DD; on or after checkout_date,no
+loans,return_date,string,Actual return date,YYYY-MM-DD; on or after checkout_date,yes for a currently open loan
